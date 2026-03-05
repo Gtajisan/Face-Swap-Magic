@@ -11,11 +11,11 @@ export function Scene2() {
     return () => clearTimeout(t);
   }, []);
 
-  const features = [
-    "Multimodal Input",
-    "Voice-Driven Characters",
-    "Native Audio Output",
-    "Storyboards"
+  const expertise = [
+    "API Architecture",
+    "Server-Side Logic", 
+    "Database Optimization",
+    "Cloud Integration"
   ];
 
   return (
@@ -25,7 +25,6 @@ export function Scene2() {
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
     >
-      {/* Dynamic Background */}
       <motion.div 
         className="absolute inset-0 opacity-20"
         animate={{
@@ -53,19 +52,20 @@ export function Scene2() {
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.2 }}
               >
-                VIDEO 3.0 OMNI
+                DEVELOPER PROFILE
               </motion.div>
               
               <h2 className="text-[4.5vw] font-bold text-white leading-tight tracking-tight max-w-[80%]">
-                All-in-One <span className="text-blue-500">Multimodal</span> Experience
+                Farhan Muh Tasim <br/>
+                <span className="text-blue-500 text-[3vw]">Self-Taught Programmer</span>
               </h2>
             </motion.div>
           )}
         </AnimatePresence>
 
         <div className="grid grid-cols-2 gap-[2vw] max-w-4xl">
-          {features.map((feature, i) => (
-            <AnimatePresence key={feature}>
+          {expertise.map((item, i) => (
+            <AnimatePresence key={item}>
               {showContent && (
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
@@ -74,7 +74,7 @@ export function Scene2() {
                   className="flex items-center gap-[1vw] bg-white/5 p-[1.5vw] rounded-[1vw] border border-white/10 backdrop-blur-sm"
                 >
                   <div className="w-[0.5vw] h-[0.5vw] rounded-full bg-blue-500" />
-                  <span className="text-zinc-300 text-[1.4vw] font-light">{feature}</span>
+                  <span className="text-zinc-300 text-[1.4vw] font-light">{item}</span>
                 </motion.div>
               )}
             </AnimatePresence>
