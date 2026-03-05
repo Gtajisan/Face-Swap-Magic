@@ -1,11 +1,9 @@
-// Video Template - Replace ReplitLoadingScene with your scenes
-
 import { AnimatePresence } from 'framer-motion';
 import { useVideoPlayer } from '@/lib/video';
-import { ReplitLoadingScene } from './ReplitLoadingScene';
+import { Scene1 } from './video_scenes/Scene1';
 
 const SCENE_DURATIONS = {
-  loading: 99999999,
+  scene1: 8000,
 };
 
 export default function VideoTemplate() {
@@ -15,15 +13,11 @@ export default function VideoTemplate() {
 
   return (
     <div
-      className="w-full h-screen overflow-hidden relative"
-      style={{ backgroundColor: 'var(--color-bg-light)' }}
+      className="w-screen overflow-hidden relative bg-black"
+      style={{ aspectRatio: '16 / 9' }}
     >
-      {/* mode="wait" = sequential, "sync" = simultaneous, "popLayout" = new snaps in while old animates out */}
-      <AnimatePresence>
-        {/* Replace this with your scenes */}
-        {currentScene === 0 && (
-          <ReplitLoadingScene key="loading" />
-        )}
+      <AnimatePresence mode="wait">
+        {currentScene === 0 && <Scene1 key="scene1" />}
       </AnimatePresence>
     </div>
   );
