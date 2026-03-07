@@ -77,13 +77,13 @@ export function Scene1() {
                 className="space-y-[1vw]"
               >
                 <h1 className="text-[5vw] font-bold text-white tracking-tighter" style={{ fontFamily: 'var(--font-display)' }}>
-                  PORTRAIT
+                  FARHAN MUH
                   <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">
-                    IDENTITY
+                    TASIM
                   </span>
                 </h1>
                 <p className="text-[1.5vw] text-zinc-400 max-w-[90%] font-light" style={{ fontFamily: 'var(--font-body)' }}>
-                  Matching proportions, features, and hairstyle with precise attention to detail.
+                  17 • Self-Taught Programmer • Chattagram, Bangladesh
                 </p>
               </motion.div>
             )}
@@ -108,7 +108,7 @@ export function Scene1() {
               >
                 <img 
                   src={guyImage} 
-                  alt="Reference Portrait" 
+                  alt="Farhan Muh Tasim" 
                   className="w-full h-full object-cover"
                 />
                 
