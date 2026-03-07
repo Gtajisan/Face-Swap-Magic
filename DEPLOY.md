@@ -113,6 +113,10 @@ npm install -g vercel
 vercel --prod
 ```
 
+This project includes a `vercel.json` file that:
+- Sets the output directory to `dist/public` (matching `vite.config.ts`)
+- Rewrites extensionless routes (app paths) to `index.html` so SPA routes do not return 404 while static assets are served normally
+
 Your video will be live at your Vercel domain.
 
 ### Option C: GitHub Pages (Free)
